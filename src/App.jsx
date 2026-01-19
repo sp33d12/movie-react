@@ -12,7 +12,7 @@ function App() {
         <NavBar />
         <main className="main-content" style={{flex: 1, padding: '2rem', backgroundColor: '#242424'}}>
           <Routes>
-            <Route path="/" element={<Home />} />
+            <Route path="/home" element={<Home />} />
             <Route path="/favorites" element={<Favorites />} />
           </Routes>
         </main>
